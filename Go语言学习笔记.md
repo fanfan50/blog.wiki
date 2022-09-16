@@ -1,5 +1,5 @@
 # Go Guide
-# Go语言学习规范-[The Go Programming Language Specification](https://golang.google.cn/ref/spec#Slice_types)
+# [The Go Programming Language Specification](https://golang.google.cn/ref/spec#Slice_types)
 学习目标：
 记录规范中每部分的内容
 记录规范中没有学到的部分
